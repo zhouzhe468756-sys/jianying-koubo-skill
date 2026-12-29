@@ -29,6 +29,29 @@
 
 详见 [`SKILL.md`](SKILL.md)、[`docs/两层架构与适用边界.md`](docs/两层架构与适用边界.md) 与 [`docs/基座层接入.md`](docs/基座层接入.md)。
 
+## 来源与归属（请先看这一节）
+
+**本仓库 `jianying-koubo-skill` 是原创的口播剪辑专精层，不拷贝任何第三方代码。**
+
+它的**通用操作能力来自一个外部基座层**，本项目保留其全部版权，未修改、未重新发布：
+
+> **基座层**：`harveyzhang/jianying-editor-skill` v1.8.2
+> **MIT License · Copyright © 2026 luoluoluo22**（原作者 `luoluoluo22`，原仓 2026-10 变为 404 后由社区延续）
+> 内置 `pyJianYingDraft`（Apache-2.0）
+
+**分工很清楚：**
+
+| | 基座层 | 本项目（口播专精层） |
+|---|---|---|
+| 谁写的 | `luoluoluo22` / 社区延续 | **周者（`zhouzhe468756-sys`）原创** |
+| 许可 | MIT | MIT |
+| 提供什么 | 通用剪映操作：选片、导入、代理、字幕对齐、配音、特效、导出 | 口播专属判断：60 条硬规则、15 条 QC 红线、零 token 导出接力 |
+| 代码 | 外部仓库，本项目不包含 | 本仓库全部文件 |
+
+**别人用这个仓库时，不会拿到基座层的代码**——基座层是可选的外部依赖，需要自行 `git clone` 安装。本项目只是说明它与基座层的关系、如何接入，以及通过 `tools/jy_base_bridge.py` 探测是否已安装。
+
+完整许可与归属声明见 [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)。
+
 ## 这套东西包含什么
 
 | 目录 | 内容 | 作用 |
@@ -102,6 +125,8 @@ python jianying_handoff.py --config config.local.json --setup
 
 ## 许可与免责
 
-MIT License。本项目为社区自动化工具，与字节跳动 / 剪映官方无关，不绕过会员校验、不修改付费功能。请在有授权的素材与草稿上使用。
+**MIT License**（本项目原创代码）。
 
-基座层参考：`harveyzhang/jianying-editor-skill` v1.8.2（MIT License，Copyright © 2026 luoluoluo22；内置 `pyJianYingDraft` Apache-2.0），本项目保留其版权声明，未拷贝其代码。
+本项目为社区自动化工具，与字节跳动 / 剪映官方无关，不绕过会员校验、不修改付费功能。请在有授权的素材与草稿上使用。
+
+**第三方许可与归属声明**：本项目可选依赖的基座层 `harveyzhang/jianying-editor-skill` v1.8.2（MIT，Copyright © 2026 luoluoluo22；内置 `pyJianYingDraft` Apache-2.0）的完整许可原文与归属说明见 [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)。本项目保留其全部版权声明，未拷贝、未修改、未重新发布其任何代码。

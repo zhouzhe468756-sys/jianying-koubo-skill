@@ -6,6 +6,12 @@ metadata:
   license: MIT
   homepage: https://github.com/zhouzhe468756-sys/jianying-koubo-skill
   emoji: "🎬"
+  base_layer:
+    repo: https://github.com/harveyzhang/jianying-editor-skill
+    version: "1.8.2"
+    license: MIT
+    copyright: "Copyright (c) 2026 luoluoluo22"
+    relationship: "可选依赖，本项目保留其版权，未拷贝其代码"
 ---
 
 # 剪映口播剪辑 Skill（专精层）
@@ -70,7 +76,8 @@ metadata:
 - `README.md` — 总览、预览图、快速上手、欢迎一起精进
 - `rules/口播剪辑学习纲领_1.1.0.md` — **唯一执行标准**（60 条硬规则 + 顶层 5 问）
 - `docs/两层架构与适用边界.md` — 基座层与专精层的关系、边界、微调原则
-- `docs/基座层接入.md` — 如何可选接入 `isYangs/jianying-editor-skill`
+- `docs/基座层接入.md` — 如何可选接入基座层
+- `THIRD_PARTY_LICENSES.md` — 第三方许可与归属声明（基座层 MIT / pyJianYingDraft Apache-2.0 原文）
 - `tools/` — 零依赖字幕对齐 / QC 闸门 / 草稿操作
 - `tools/jy_base_bridge.py` — 基座层探测与能力桥接（零依赖，可选启用）
 - `handoff/` — 零 token 导出接力看门狗
