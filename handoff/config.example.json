@@ -1,0 +1,24 @@
+{
+  "project_id": "my_export_job",
+  "task_name": "JianyingHandoff_MyExportJob",
+  "state_dir": "D:\\jianying-handoff-state\\my_export_job",
+  "export_dir": "D:\\导出",
+  "source_draft": "源工程草稿名",
+  "target_draft": "目标工程草稿名",
+  "resolution": "2K",
+  "resolution_pattern": "\\b2\\s*K\\b",
+  "other_resolution_pattern": "\\b1080\\s*P\\b|\\b4\\s*K\\b|\\b720\\s*P\\b",
+  "min_final_mb": 10,
+  "source_min_final_mb": 50,
+  "stable_seconds": 25,
+  "heartbeat_sec": 60,
+  "lock_stale_sec": 180,
+  "max_phase_retries": 9,
+  "source_timeout_sec": 43200,
+  "target_timeout_sec": 14400,
+  "jianying_exe": [
+    "D:\\Program Files\\JianyingPro\\JianyingPro.exe"
+  ],
+  "pythonw": "C:\\Python313\\pythonw.exe",
+  "uia_scripts": "C:\\path\\to\\jianying-editor\\scripts"
+}
